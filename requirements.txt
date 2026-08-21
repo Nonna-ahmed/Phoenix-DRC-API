@@ -9,4 +9,3 @@ uvicorn[standard]
 pydantic
 africastalking
 requests
-gunicorn
